@@ -1,0 +1,19 @@
+{
+  "authorization": null,
+  "cookies": [],
+  "by_tab": {
+    "225BC75C8F4CDF66B0ED0B2F0231BBCF": {
+      "url": "https://zzer.com/portal/",
+      "localStorage": {},
+      "sessionStorage": {}
+    },
+    "466CC1C6742328E83E6CF00A77C8A049": {
+      "url": "https://mix.goshare2.com/spread/land",
+      "localStorage": {
+        "zzer-deviceId": "a8065697-c481-4e8f-bb62-4d3038cea629"
+      },
+      "sessionStorage": {}
+    }
+  },
+  "captured_at": 1763529604
+}
